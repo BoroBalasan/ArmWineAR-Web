@@ -1,0 +1,23 @@
+{
+  "imagePath": "assets/targets/PapLabel_luminance.jpg",
+  "metadata": null,
+  "name": "PapLabel",
+  "type": "PLANAR",
+  "properties": {
+    "left": 0,
+    "top": 164,
+    "width": 714,
+    "height": 952,
+    "isRotated": false,
+    "originalWidth": 714,
+    "originalHeight": 1280
+  },
+  "resources": {
+    "originalImage": "PapLabel_original.jpg",
+    "croppedImage": "PapLabel_cropped.jpg",
+    "thumbnailImage": "PapLabel_thumbnail.jpg",
+    "luminanceImage": "PapLabel_luminance.jpg"
+  },
+  "created": 1776867613110,
+  "updated": 1776867613110
+}

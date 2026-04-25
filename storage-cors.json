@@ -1,0 +1,8 @@
+[
+  {
+    "origin": ["https://armwinear.web.app", "https://armwinear.firebaseapp.com"],
+    "method": ["GET", "HEAD"],
+    "maxAgeSeconds": 3600,
+    "responseHeader": ["Content-Type", "Range", "Accept-Ranges", "Content-Length"]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "imagePath": "assets/targets/AramLabel_luminance.jpg",
+  "metadata": null,
+  "name": "AramLabel",
+  "type": "PLANAR",
+  "properties": {
+    "left": 128,
+    "top": 0,
+    "width": 768,
+    "height": 1024,
+    "isRotated": true,
+    "originalWidth": 1024,
+    "originalHeight": 1024
+  },
+  "resources": {
+    "originalImage": "AramLabel_original.jpg",
+    "croppedImage": "AramLabel_cropped.jpg",
+    "thumbnailImage": "AramLabel_thumbnail.jpg",
+    "luminanceImage": "AramLabel_luminance.jpg"
+  },
+  "created": 1776867506451,
+  "updated": 1776867506451
+}

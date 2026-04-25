@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>ArmWine AR — Ancient Kings. Living Labels.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-home">
+
+  <!-- ── Navigation ─────────────────────────────────────────────────────── -->
+  <nav id="mainNav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-mark">W</span>
+        <div class="nav-logo-text">
+          <span class="nav-brand">ArmWine</span>
+          <span class="nav-tagline-text">AR</span>
+        </div>
+      </a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn"        data-lang="hy">HY</button>
+        <button class="lang-btn"        data-lang="ru">RU</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Hero ──────────────────────────────────────────────────────────── -->
+  <section class="hero">
+    <!-- Three king portraits as atmospheric backdrop -->
+    <div class="hero-kings" aria-hidden="true">
+      <div class="hero-king hero-king--left">
+        <img src="assets/images/AramLabel.jpg" alt="" />
+      </div>
+      <div class="hero-king hero-king--center">
+        <img src="assets/images/TigranLabel.jpg" alt="" />
+      </div>
+      <div class="hero-king hero-king--right">
+        <img src="assets/images/PapLabel.jpg" alt="" />
+      </div>
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow">WINE &middot; HISTORY &middot; AUGMENTED REALITY</p>
+      <h1 class="hero-title" data-i18n="heroTitle">Scan the Label.<br>Discover the Story.</h1>
+      <p class="hero-sub" data-i18n="heroTagline">Point your camera at any ArmWine bottle label to unlock an immersive AR video experience.</p>
+      <a href="ar.html" class="btn-hero" data-i18n="startBtn">START EXPERIENCE</a>
+      <p class="hero-hint" data-i18n="heroHint">No app install needed — works in your browser</p>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="hero-scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ── Divider ────────────────────────────────────────────────────────── -->
+  <div class="gold-divider" aria-hidden="true"></div>
+
+  <!-- ── Kings Section ─────────────────────────────────────────────────── -->
+  <section class="kings-section" id="kings">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <p class="eyebrow" data-i18n="kingsEyebrow">THE WINES</p>
+        <h2 class="section-title" data-i18n="kingsTitle">Three Kings.<br>Three Legacies.</h2>
+        <p class="section-sub" data-i18n="kingsSubtitle">Each ArmWine label honours a legendary Armenian king who shaped a civilisation. Scan the label and hear their story come alive.</p>
+      </div>
+
+      <div class="kings-grid">
+        <article class="king-card reveal">
+          <div class="king-img-wrap">
+            <img src="assets/images/AramLabel.jpg" alt="King Aram wine label" loading="lazy" />
+            <div class="king-ar-badge">AR</div>
+          </div>
+          <div class="king-body">
+            <p class="king-role" data-i18n="aramRole">The Warrior King</p>
+            <h3 class="king-name" data-i18n="aramName">ARAM</h3>
+            <p class="king-desc" data-i18n="aramDesc">A bold red wine honouring the legendary Armenian king — as commanding and enduring as his reign.</p>
+            <a href="ar.html" class="btn-scan" data-i18n="scanBtn">SCAN LABEL</a>
+          </div>
+        </article>
+
+        <article class="king-card reveal" style="--delay:.15s">
+          <div class="king-img-wrap">
+            <img src="assets/images/TigranLabel.jpg" alt="King Tigran wine label" loading="lazy" />
+            <div class="king-ar-badge">AR</div>
+          </div>
+          <div class="king-body">
+            <p class="king-role" data-i18n="tigranRole">The Great King</p>
+            <h3 class="king-name" data-i18n="tigranName">TIGRAN</h3>
+            <p class="king-desc" data-i18n="tigranDesc">Elegant power named for the founder of Tigranakert — an empire stretching from sea to sea.</p>
+            <a href="ar.html" class="btn-scan" data-i18n="scanBtn">SCAN LABEL</a>
+          </div>
+        </article>
+
+        <article class="king-card reveal" style="--delay:.30s">
+          <div class="king-img-wrap">
+            <img src="assets/images/PapLabel.jpg" alt="King Pap wine label" loading="lazy" />
+            <div class="king-ar-badge">AR</div>
+          </div>
+          <div class="king-body">
+            <p class="king-role" data-i18n="papRole">The Reformer King</p>
+            <h3 class="king-name" data-i18n="papName">PAP</h3>
+            <p class="king-desc" data-i18n="papDesc">A vibrant wine celebrating King Pap — bold reformer who defied empires and reshaped his nation.</p>
+            <a href="ar.html" class="btn-scan" data-i18n="scanBtn">SCAN LABEL</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── AR Feature ─────────────────────────────────────────────────────── -->
+  <section class="ar-section" id="experience">
+    <div class="ar-bg-glow" aria-hidden="true"></div>
+    <div class="section-inner">
+      <div class="ar-layout">
+
+        <!-- Phone mockup -->
+        <div class="ar-visual reveal">
+          <div class="phone-wrap">
+            <div class="phone-mockup">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <img src="assets/images/TigranLabel.jpg" alt="AR demo — King Tigran" loading="lazy" />
+                <div class="phone-scan-overlay">
+                  <div class="phone-scan-corner tl"></div>
+                  <div class="phone-scan-corner tr"></div>
+                  <div class="phone-scan-corner bl"></div>
+                  <div class="phone-scan-corner br"></div>
+                </div>
+              </div>
+              <div class="phone-live-badge">● AR LIVE</div>
+            </div>
+            <div class="phone-glow" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="ar-text reveal" style="--delay:.2s">
+          <p class="eyebrow" data-i18n="arEyebrow">THE EXPERIENCE</p>
+          <h2 class="section-title" data-i18n="arTitle">Watch History<br>Come Alive.</h2>
+          <p class="section-sub" data-i18n="arSubtitle">Point your camera at any ArmWine bottle label. The king on the label speaks — no app needed, just your browser.</p>
+
+          <div class="ar-steps">
+            <div class="ar-step">
+              <div class="ar-step-num">01</div>
+              <p data-i18n="step1">Tap <strong>Start Experience</strong> and allow camera access</p>
+            </div>
+            <div class="ar-step">
+              <div class="ar-step-num">02</div>
+              <p data-i18n="step2">Point your camera at an ArmWine bottle label</p>
+            </div>
+            <div class="ar-step">
+              <div class="ar-step-num">03</div>
+              <p data-i18n="step3">Watch the label come alive with an AR video</p>
+            </div>
+          </div>
+
+          <a href="ar.html" class="btn-primary" data-i18n="startBtn">START EXPERIENCE</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Collection ────────────────────────────────────────────────────── -->
+  <section class="collection-section" id="collection">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <p class="eyebrow" data-i18n="collEyebrow">THE COLLECTION</p>
+        <h2 class="section-title" data-i18n="collectionTitle">Our Collection</h2>
+      </div>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <!-- ── CTA Banner ─────────────────────────────────────────────────────── -->
+  <section class="cta-section">
+    <div class="cta-glow" aria-hidden="true"></div>
+    <div class="cta-kings" aria-hidden="true">
+      <img src="assets/images/AramLabel.jpg" alt="" class="cta-king cta-king--l" />
+      <img src="assets/images/PapLabel.jpg"  alt="" class="cta-king cta-king--r" />
+    </div>
+    <div class="cta-overlay" aria-hidden="true"></div>
+    <div class="section-inner cta-inner reveal">
+      <p class="eyebrow" data-i18n="ctaEyebrow">READY?</p>
+      <h2 class="cta-title" data-i18n="ctaTitle">Your history awaits.</h2>
+      <p class="cta-sub"   data-i18n="ctaSub">Scan the label. Hear the king's story.</p>
+      <a href="ar.html" class="btn-hero" data-i18n="startBtn">START EXPERIENCE</a>
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────────────────────────── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo-mark">W</span>
+        <div>
+          <div class="footer-brand-name">ArmWine AR</div>
+          <div class="footer-brand-tag">WINE · HISTORY · EXPERIENCE</div>
+        </div>
+      </div>
+      <nav class="footer-links">
+        <a href="https://armwine.am" target="_blank" data-i18n="shopLink">Visit Our Shop</a>
+        <span class="footer-sep">·</span>
+        <a href="ar.html" data-i18n="footerAR">Try AR</a>
+      </nav>
+      <p class="footer-copy">© ArmWine</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/catalog.js"></script>
+  <script>
+    // Scroll reveal via IntersectionObserver
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // Nav: add .scrolled class after scrolling 60px
+    const nav = document.getElementById('mainNav');
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 60);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+</body>
+</html>

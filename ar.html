@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>ArmWine AR — Scan</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@8thwall/engine-binary/dist/xr.js"
+          data-preload-chunks="slam"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.150.0/build/three.min.js"></script>
+
+  <link rel="stylesheet" href="css/ar.css" />
+
+  <style>
+    #_dbgBtn{position:fixed;top:70px;right:0;z-index:99999;background:rgba(0,0,0,.6);
+             color:#8f8;font:10px monospace;padding:3px 6px;border:none;cursor:pointer;
+             border-radius:4px 0 0 4px;letter-spacing:1px;}
+    #_dbg{display:none;position:fixed;bottom:0;left:0;right:0;z-index:99998;
+          background:rgba(0,0,0,.88);color:#0f0;font:9px/1.4 monospace;
+          padding:5px 7px;max-height:35vh;overflow-y:auto;word-break:break-all;}
+    #_dbg.open{display:block;}
+  </style>
+  <script>
+    var _dbgLines=[];
+    function _dbg(cls,msg){
+      var col=cls==='E'?'#f66':cls==='W'?'#fa0':'#8f8';
+      _dbgLines.push('<span style="color:'+col+'">'+(cls==='E'?'ERR ':cls==='W'?'WRN ':'')+msg+'</span>');
+      var el=document.getElementById('_dbg');
+      if(el&&el.classList.contains('open')){el.innerHTML=_dbgLines.slice(-60).join('<br>');el.scrollTop=el.scrollHeight;}
+    }
+    var _ol=console.log,_ow=console.warn,_oe=console.error;
+    console.log  =function(){_ol.apply(console,arguments);_dbg('I',Array.from(arguments).join(' '));};
+    console.warn =function(){_ow.apply(console,arguments);_dbg('W',Array.from(arguments).join(' '));};
+    console.error=function(){_oe.apply(console,arguments);_dbg('E',Array.from(arguments).join(' '));};
+    window.onerror=function(m,s,l,c,err){_dbg('E',m+' L'+l+(err?' ['+err.name+']':''));return false;};
+    window.addEventListener('unhandledrejection',function(e){
+      _dbg('E','UNHANDLED:'+(e.reason&&e.reason.message||String(e.reason)));
+    });
+  </script>
+</head>
+<body>
+  <button id="_dbgBtn" onclick="var d=document.getElementById('_dbg');d.classList.toggle('open');if(d.classList.contains('open')){d.innerHTML=_dbgLines.slice(-60).join('<br>');d.scrollTop=d.scrollHeight;}">DBG</button>
+  <div id="_dbg"></div>
+
+  <!-- 8th Wall camera canvas -->
+  <canvas id="ar-canvas"></canvas>
+
+  <!-- Three.js transparent overlay canvas — video plane rendered here each frame -->
+  <canvas id="ar-three"></canvas>
+
+  <!-- Hidden video element used as VideoTexture source -->
+  <video id="vidEl" playsinline webkit-playsinline preload="none"
+         muted crossorigin="anonymous" style="display:none"></video>
+
+  <div id="overlay">
+    <a href="index.html" class="btn-back" data-i18n="backBtn">‹ MENU</a>
+
+    <div class="lang-switcher-ar">
+      <button class="lang-btn-ar" data-lang="en">ENG</button>
+      <button class="lang-btn-ar" data-lang="hy">ARM</button>
+      <button class="lang-btn-ar" data-lang="ru">RUS</button>
+    </div>
+
+    <div id="loadingScreen">
+      <div class="load-ring"></div>
+      <p id="loadingTxt" data-i18n="loadingTxt">Preparing AR…</p>
+    </div>
+
+    <div id="scanHint" class="hidden">
+      <div class="scan-frame"></div>
+      <p id="scanTxt" data-i18n="scanTxt">Point at a wine label</p>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/ar.js"></script>
+</body>
+</html>

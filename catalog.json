@@ -1,0 +1,34 @@
+{
+  "wines": [
+    {
+      "id": "AramLabel",
+      "shopUrl": "https://armwine.am",
+      "name_en": "Aram",
+      "name_hy": "Արամ",
+      "name_ru": "Арам",
+      "desc_en": "A bold red wine honouring\nthe legendary Armenian king.",
+      "desc_hy": "Կարմիր գինի հայ\nարքայի պատվին։",
+      "desc_ru": "Насыщенное красное вино\nв честь армянского царя."
+    },
+    {
+      "id": "PapLabel",
+      "shopUrl": "https://armwine.am",
+      "name_en": "Pap",
+      "name_hy": "Պապ",
+      "name_ru": "Пап",
+      "desc_en": "A vibrant wine celebrating\nKing Pap of Armenia.",
+      "desc_hy": "Կենսուռ գինի հայ\nՊապ արքայի պատվին։",
+      "desc_ru": "Яркое вино в честь\nармянского царя Папа."
+    },
+    {
+      "id": "TigranLabel",
+      "shopUrl": "https://armwine.am",
+      "name_en": "Tigran",
+      "name_hy": "Տիգրան",
+      "name_ru": "Тигран",
+      "desc_en": "Elegant power named for\nthe founder of Tigranakert.",
+      "desc_hy": "Հզոր եւ էլեգանտ,\nՏիգրանակերտ հիմնողի անունով։",
+      "desc_ru": "Элегантное и мощное,\nв честь основателя Тиграны."
+    }
+  ]
+}

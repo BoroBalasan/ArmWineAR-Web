@@ -1,0 +1,23 @@
+{
+  "imagePath": "assets/targets/TigranLabel_luminance.jpg",
+  "metadata": null,
+  "name": "TigranLabel",
+  "type": "PLANAR",
+  "properties": {
+    "left": 0,
+    "top": 164,
+    "width": 714,
+    "height": 952,
+    "isRotated": false,
+    "originalWidth": 714,
+    "originalHeight": 1280
+  },
+  "resources": {
+    "originalImage": "TigranLabel_original.jpg",
+    "croppedImage": "TigranLabel_cropped.jpg",
+    "thumbnailImage": "TigranLabel_thumbnail.jpg",
+    "luminanceImage": "TigranLabel_luminance.jpg"
+  },
+  "created": 1776867656503,
+  "updated": 1776867656503
+}

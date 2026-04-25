@@ -1,0 +1,9 @@
+node_modules/
+.firebase/
+*.log
+.DS_Store
+Thumbs.db
+# Local Claude Code settings (per-user, not team-shared)
+.claude/settings.local.json
+# Video files — large, deploy via `firebase deploy` not git
+videos/*.mp4
